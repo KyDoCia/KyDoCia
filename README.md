@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Cauan Schwamm — Founder, software and game systems developer" />
+<img src="./assets/obsidian-crimson-banner.webp" width="100%" alt="Cauan Schwamm — Software Engineer. System Architecture, Backend Development, Cybersecurity, Game Engineering." />
 
 [Portfolio](https://schwamm.withing.workers.dev) · [Guardian Showcase](https://github.com/KyDoCia/Guardian-Showcase) · [Executed CI](https://github.com/KyDoCia/Guardian-Showcase/actions/runs/49962146857)
 
