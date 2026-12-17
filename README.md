@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/obsidian-crimson-banner.webp" width="100%" alt="Cauan Schwamm — Software Engineer. System Architecture, Backend Development, Cybersecurity, Game Engineering." />
   <p>
-    <a href="https://obsidian-v2-schwamm.withing.workers.dev/">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://schwamm.withing.workers.dev/">Portfolio</a> &nbsp;·&nbsp;
     <a href="https://github.com/KyDoCia/Guardian-Showcase">Guardian Showcase</a> &nbsp;·&nbsp;
     <a href="https://github.com/KyDoCia/Guardian-Showcase/actions/runs/49962146857">Executed CI</a>
   </p>
@@ -35,7 +35,7 @@
     <tr><td align="center"><strong>VEXOR</strong></td><td align="center">Competitive matchmaking, ranked play, match lifecycle and operations</td><td align="center">Active development</td></tr>
     <tr><td align="center"><strong>VORVEN</strong></td><td align="center">Esports organization, recruitment, team management and Discord integration</td><td align="center">Active</td></tr>
     <tr><td align="center"><strong>CATCH THE FLAG</strong></td><td align="center">Server-authoritative 6v6 multiplayer, objectives and round lifecycle</td><td align="center">Development</td></tr>
-    <tr><td align="center"><strong>Dead Engine</strong></td><td align="center">First-person camera, R15 locomotion and atmosphere</td><td align="center">Technical prototype</td></tr>
+    <tr><td align="center"><strong>Dread Engine</strong></td><td align="center">First-person camera, R15 locomotion and atmosphere</td><td align="center">Technical prototype</td></tr>
   </tbody>
 </table>
 </div>
@@ -53,7 +53,7 @@
 <p align="center">I build games and competitive platforms, prioritizing explicit trust boundaries,<br />maintainable architecture and reproducible evidence over unsupported claims.<br />Most commercial source code is private.</p>
 
 <p align="center">
-  <a href="https://obsidian-v2-schwamm.withing.workers.dev/">Explore the portfolio</a> &nbsp;·&nbsp;
+  <a href="https://schwamm.withing.workers.dev/">Explore the portfolio</a> &nbsp;·&nbsp;
   <a href="https://github.com/KyDoCia/Guardian-Showcase">Inspect public engineering work</a>
 </p>
 <p align="center"><sub>Software &amp; game engineering · Brazil</sub></p>
