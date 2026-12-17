@@ -20,10 +20,10 @@ I care about how a product feels to its users and how reliably it behaves under 
 
 | Project | Focus | Stage |
 | --- | --- | --- |
+| **Guardian** | Server-authoritative Roblox security architecture | [Public engineering sample](https://github.com/KyDoCia/Guardian-Showcase) |
 | **VEXOR** | Independent competitive platform: matchmaking, ranked play and competitive operations | Active development |
 | **VORVEN** | Esports organization and member platform: recruitment, teams and coaching operations | Active |
 | **CATCH THE FLAG** | Roblox 6v6 multiplayer gameplay, round lifecycle and server-authoritative objectives | Development |
-| **Guardian** | Server-authoritative Roblox security architecture | [Public engineering sample](https://github.com/KyDoCia/Guardian-Showcase) |
 | **Horror Template** | First-person camera, R15 locomotion and atmospheric gameplay | Technical prototype |
 
 Most production source code is private. The public Guardian sample is intentionally limited; it is not a distributable anti-cheat.
@@ -42,9 +42,15 @@ Most production source code is private. The public Guardian sample is intentiona
 - Prefer reproducible tests and measured evidence over unsupported claims.
 - Make product decisions around real user needs and operational constraints.
 
-## Public work
+## Flagship engineering evidence
 
 [Guardian Security Framework — Engineering Showcase](https://github.com/KyDoCia/Guardian-Showcase) documents selected trust boundaries, validation contracts and diagnostic failure semantics.
+
+- [Evidence map](https://github.com/KyDoCia/Guardian-Showcase/blob/main/docs/public-evidence.md): implementation and test coverage mapping.
+- [Trust model](https://github.com/KyDoCia/Guardian-Showcase/blob/main/docs/trust-model.md): server authority and explicit invariants.
+- [Failure semantics](https://github.com/KyDoCia/Guardian-Showcase/blob/main/docs/failure-semantics.md): bounded diagnostics and failure isolation.
+
+The public repository contains test source, not a claim of executed runtime validation, an external audit or performance benchmarks.
 
 For project discussions and collaboration, see my [portfolio](https://schwamm.withing.workers.dev).
 
