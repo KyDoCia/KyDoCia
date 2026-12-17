@@ -35,7 +35,7 @@
     <tr><td align="center"><strong>VEXOR</strong></td><td align="center">Competitive matchmaking, ranked play, match lifecycle and operations</td><td align="center">Active development</td></tr>
     <tr><td align="center"><strong>VORVEN</strong></td><td align="center">Esports organization, recruitment, team management and Discord integration</td><td align="center">Active</td></tr>
     <tr><td align="center"><strong>CATCH THE FLAG</strong></td><td align="center">Server-authoritative 6v6 multiplayer, objectives and round lifecycle</td><td align="center">Development</td></tr>
-    <tr><td align="center"><strong>Horror Template</strong></td><td align="center">First-person camera, R15 locomotion and atmosphere</td><td align="center">Technical prototype</td></tr>
+    <tr><td align="center"><strong>Dead Engine</strong></td><td align="center">First-person camera, R15 locomotion and atmosphere</td><td align="center">Technical prototype</td></tr>
   </tbody>
 </table>
 </div>
