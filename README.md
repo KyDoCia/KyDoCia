@@ -50,7 +50,7 @@ Most production source code is private. The public Guardian sample is intentiona
 - [Trust model](https://github.com/KyDoCia/Guardian-Showcase/blob/main/docs/trust-model.md): server authority and explicit invariants.
 - [Failure semantics](https://github.com/KyDoCia/Guardian-Showcase/blob/main/docs/failure-semantics.md): bounded diagnostics and failure isolation.
 
-The public repository contains test source, not a claim of executed runtime validation, an external audit or performance benchmarks.
+The public sample passed **19/19 tests** and completed three sequential Luau microbenchmarks (180,000 measured operations) in standalone Lune CI. [Inspect the executed run and logs](https://github.com/KyDoCia/Guardian-Showcase/actions/runs/49962146857) · [Original evidence archive](https://github.com/KyDoCia/Guardian-Showcase/actions/runs/49962146857/artifacts/17074951203). Results cover the public sample, not production, Roblox Studio, or an independent audit.
 
 For project discussions and collaboration, see my [portfolio](https://schwamm.withing.workers.dev).
 
