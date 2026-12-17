@@ -26,16 +26,16 @@
   <path d="M0 335C210 285 340 362 520 326C730 284 850 255 1040 294C1240 336 1405 299 1600 246V420H0V335Z" fill="#FFFFFF" fill-opacity="0.018"/>
   <path d="M0 360C250 315 340 390 570 350C780 314 965 286 1160 328C1320 362 1450 337 1600 304V420H0V360Z" fill="#7C5CFF" fill-opacity="0.035"/>
 
-  <text x="800" y="128" text-anchor="middle" fill="#F5F5F7" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8">KYDOCIA</text>
-  <text x="800" y="177" text-anchor="middle" fill="#A6A6B0" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="3">ROBLOX GAMEPLAY &amp; SYSTEMS DEVELOPER</text>
+  <text x="800" y="128" text-anchor="middle" fill="#F5F5F7" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="8">CAUAN SCHWAMM</text>
+  <text x="800" y="177" text-anchor="middle" fill="#A6A6B0" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="3">SOFTWARE &amp; GAME ENGINEERING</text>
 
   <rect x="365" y="226" width="870" height="1.5" fill="url(#line)"/>
 
   <g font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" fill="#E8E7EE">
-    <text x="470" y="288" text-anchor="middle">LUAU</text>
+    <text x="470" y="288" text-anchor="middle">GAMEPLAY</text>
     <text x="650" y="288" text-anchor="middle">MULTIPLAYER</text>
     <text x="860" y="288" text-anchor="middle">BACKEND</text>
-    <text x="1050" y="288" text-anchor="middle">OPTIMIZATION</text>
+    <text x="1050" y="288" text-anchor="middle">PRODUCT</text>
   </g>
 
   <g stroke="#7C5CFF" stroke-opacity="0.35">
@@ -44,5 +44,5 @@
     <line x1="950" y1="264" x2="950" y2="300"/>
   </g>
 
-  <text x="800" y="355" text-anchor="middle" fill="#777783" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="2">SECURE · SCALABLE · MAINTAINABLE · PRODUCTION-FOCUSED</text>
+  <text x="800" y="355" text-anchor="middle" fill="#777783" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="2">COMPETITIVE SYSTEMS · PRODUCT ENGINEERING · SECURITY</text>
 </svg>
